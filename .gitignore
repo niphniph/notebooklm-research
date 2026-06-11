@@ -2,3 +2,10 @@
 .gemini/GEMINI.md          # → global identity + rules
 .gemini/extensions/        # → package extension directories + extensions.json
 .gemini/user-extensions/   # → user-created extensions (never touched by updates)
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
