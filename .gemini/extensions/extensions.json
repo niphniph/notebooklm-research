@@ -1,0 +1,14 @@
+{
+    "_instructions": "Set any extension to true to activate it. The agent handles the rest. You can also just ask the agent to activate an extension for you - no need to edit this file manually.",
+    "setup-package-manager": "done",
+    "beads-workflow": false,
+    "notebooklm-research": true,
+    "orbit-planning": false,
+    "cloudflare-mcp": true,
+    "firecrawl": false,
+    "minibook-pipeline": false,
+    "notion-publishing": true,
+    "autorag-pipeline": false,
+    "web-blog": false,
+    "google": false
+}

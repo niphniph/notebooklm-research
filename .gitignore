@@ -1,0 +1,4 @@
+# Antigravity global symlinks - these point to ~/.gemini/ and are local-only
+.gemini/GEMINI.md          # → global identity + rules
+.gemini/extensions/        # → package extension directories + extensions.json
+.gemini/user-extensions/   # → user-created extensions (never touched by updates)
